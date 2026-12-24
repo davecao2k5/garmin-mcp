@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*token*.json
+*.zip
+fit/
+*.fit
